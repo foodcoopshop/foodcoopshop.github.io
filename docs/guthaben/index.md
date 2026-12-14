@@ -13,6 +13,12 @@ Das Guthaben-System ist ein digitales Kontoblatt, in dem für jedes Mitglied all
 * [Guthaben-System mit automatischem Kontoabgleich - **empfohlen**](/guthaben/automatischer-kontoabgleich)
 * [Guthaben-System mit selbstständiger Aufladung - **nicht empfohlen**](/guthaben/selbststaendige-aufladung)
 
+## QR-Code für Überweisungen
+:::tip[Neu in v4.4 (Herbst 2027)]
+In der Guthaben-Übersicht wird neben den Bankdaten ein QR-Code angezeigt. Dieser kann mit den meisten Banking-Apps gescannt werden, Empfänger, IBAN, Betrag und Verwendungszweck sind dann bereits ausgefüllt.
+:::
+
+
 ## Superadmin-Funktionen
 
 Superadmins können auch Guthaben-Aufladungen und Rückzahlungen (z.B. wenn das Mitglied aus dem Verein ausscheidet und noch über Guthaben verfügt) für andere Mitglieder tätigen, sowie bereits getätigte Einzahlungen aus fremden Guthaben-Konten löschen. Dazu in der Mitglieder-Liste auf den jeweiligen Kontostand des Mitglieds klicken.
