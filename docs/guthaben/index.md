@@ -17,7 +17,7 @@ Das Guthaben-System ist ein digitales Kontoblatt, in dem für jedes Mitglied all
 :::tip[Neu in v4.4 (Herbst 2027)]
 In der Guthaben-Übersicht wird neben den Bankdaten ein QR-Code angezeigt. Dieser kann mit den meisten Banking-Apps gescannt werden, Empfänger, IBAN, Betrag und Verwendungszweck sind dann bereits ausgefüllt.
 
-Für den QR-Code gibt es unter "Homepage-Verwaltung / Einstellungen / Guthaben-System" die folgenden Felder:
+Für den QR-Code gibt es unter "Homepage-Verwaltung / Einstellungen / Guthaben und Zahlungen" die folgenden Felder:
 
 * **Kontoinhaber:** Name des Kontoinhabers für die Guthaben-Einzahlungen. Ohne Kontoinhaber wird kein QR-Code angezeigt.
 * **IBAN:** Ohne IBAN wird kein QR-Code angezeigt.
