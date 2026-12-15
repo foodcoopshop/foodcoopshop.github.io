@@ -13,9 +13,24 @@ Das Guthaben-System ist ein digitales Kontoblatt, in dem für jedes Mitglied all
 * [Guthaben-System mit automatischem Kontoabgleich - **empfohlen**](/guthaben/automatischer-kontoabgleich)
 * [Guthaben-System mit selbstständiger Aufladung - **nicht empfohlen**](/guthaben/selbststaendige-aufladung)
 
-## QR-Code für Überweisungen
+## QR-Code für Überweisungen {#qr-code}
 :::tip[Neu in v4.4 (Herbst 2027)]
 In der Guthaben-Übersicht wird neben den Bankdaten ein QR-Code angezeigt. Dieser kann mit den meisten Banking-Apps gescannt werden, Empfänger, IBAN, Betrag und Verwendungszweck sind dann bereits ausgefüllt.
+
+Für den QR-Code gibt es unter "Homepage-Verwaltung / Einstellungen / Guthaben-System" die folgenden Felder:
+
+* **Kontoinhaber:** Name des Kontoinhabers für die Guthaben-Einzahlungen. Ohne Kontoinhaber wird kein QR-Code angezeigt.
+* **IBAN:** Ohne IBAN wird kein QR-Code angezeigt.
+* **BIC:** optional
+
+Das bisherige Feld "Zusätzliche Infos für die Guthaben-Einzahlungen" (früher "Bankverbindung") wird weiterhin bei den Bankdaten angezeigt, z.B. für Hinweise zum Verwendungszweck.
+
+Beim Update werden Kontoinhaber, IBAN und BIC automatisch aus den bisherigen Bankdaten vorbefüllt. Die bisherigen Bankdaten bleiben dabei unverändert.
+
+* Übernommen werden nur eine IBAN mit gültiger Prüfsumme und ein gültiger BIC.
+* Wird kein Kontoinhaber gefunden (z.B. wenn nur der Name der Bank angegeben war), wird der Name der Foodcoop eingetragen.
+
+Bitte nach dem Update die drei Felder kontrollieren - vor allem den Kontoinhaber: Gehört das Konto nicht der Foodcoop selbst (sondern z.B. einem Verein oder einer Privatperson), muss er korrigiert werden.
 :::
 
 

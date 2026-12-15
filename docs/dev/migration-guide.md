@@ -15,6 +15,7 @@
 * [replace source code](#replace-source-code)
 * [execute migrations](#execute-migrations)
 * [clear cache](#clear-cache)
+* New settings `FCS_BANK_ACCOUNT_HOLDER`, `FCS_BANK_ACCOUNT_IBAN` and `FCS_BANK_ACCOUNT_BIC` are used for the QR code for credit uploads. The migration prefills them from `FCS_BANK_ACCOUNT_DATA` (only an IBAN with a valid checksum and a valid BIC are taken over; if no account holder is found, `FCS_APP_NAME` is used). Please check the values in the settings after the update, especially the account holder: if the bank account does not belong to the foodcoop itself (e.g. an association or a private person), correct it. `FCS_BANK_ACCOUNT_DATA` is not changed and is still shown as additional info.
 
 ## 4.3.1 - Security Release
 :::tip[This is the latest stable version.]
